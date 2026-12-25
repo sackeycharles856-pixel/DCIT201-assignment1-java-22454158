@@ -2,7 +2,7 @@
 
 - Full name: Charles Sackey
 - Student ID: 22454158
-- GitHub repository: https://github.com/sackeycharles856-pixel/dcit201-assignment1-java-22454158
+- GitHub repository: https://github.com/sackeycharles856-pixel/DCIT201-assignment1-java-22454158
 
 ## How to run
 
